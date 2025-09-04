@@ -1,0 +1,22 @@
+[ 2025-09-04 21:54:57,319 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-09-04 21:54:57,466 ] 97 werkzeug - INFO -  * Debugger PIN: 931-948-689
+[ 2025-09-04 21:55:27,138 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:55:27] "GET / HTTP/1.1" 200 -
+[ 2025-09-04 21:55:32,708 ] 69 root - INFO - Entered initiate_data_ingestion method of Data_Ingestion class
+[ 2025-09-04 21:55:32,708 ] 39 root - INFO - Exporting data from mongodb
+[ 2025-09-04 21:55:32,952 ] 46 root - INFO - Saving exported data into feature store file path: artifacts\09_04_2025_21_54_56\data_ingestion
+[ 2025-09-04 21:55:32,961 ] 74 root - INFO - Got the data from mongodb
+[ 2025-09-04 21:55:32,961 ] 76 root - INFO - Exited initiate_data_ingestion method of Data_Ingestion class
+[ 2025-09-04 21:55:32,963 ] 252 root - INFO - Entered initiate_data_validation method of Data_Validation class
+[ 2025-09-04 21:55:32,963 ] 255 root - INFO - Initiated data validation for the dataset
+[ 2025-09-04 21:55:33,006 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:55:33] "[35m[1mGET /train HTTP/1.1[0m" 500 -
+[ 2025-09-04 21:55:33,017 ] 69 root - INFO - Entered initiate_data_ingestion method of Data_Ingestion class
+[ 2025-09-04 21:55:33,018 ] 39 root - INFO - Exporting data from mongodb
+[ 2025-09-04 21:55:33,030 ] 46 root - INFO - Saving exported data into feature store file path: artifacts\09_04_2025_21_54_56\data_ingestion
+[ 2025-09-04 21:55:33,044 ] 74 root - INFO - Got the data from mongodb
+[ 2025-09-04 21:55:33,044 ] 76 root - INFO - Exited initiate_data_ingestion method of Data_Ingestion class
+[ 2025-09-04 21:55:33,044 ] 252 root - INFO - Entered initiate_data_validation method of Data_Validation class
+[ 2025-09-04 21:55:33,044 ] 255 root - INFO - Initiated data validation for the dataset
+[ 2025-09-04 21:55:33,061 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:55:33] "[35m[1mGET /train HTTP/1.1[0m" 500 -
+[ 2025-09-04 21:55:33,329 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:55:33] "[36mGET /train?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[ 2025-09-04 21:55:33,392 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:55:33] "[36mGET /train?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[ 2025-09-04 21:55:33,796 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:55:33] "GET /train?__debugger__=yes&cmd=resource&f=console.png&s=dQVl73HfkjG5BFVGVhGm HTTP/1.1" 200 -

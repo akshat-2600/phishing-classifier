@@ -1,0 +1,25 @@
+[ 2025-09-04 22:10:02,545 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-09-04 22:10:02,642 ] 97 werkzeug - INFO -  * Debugger PIN: 931-948-689
+[ 2025-09-04 22:10:11,164 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 22:10:11] "GET / HTTP/1.1" 200 -
+[ 2025-09-04 22:10:16,581 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 22:10:16] "GET /predict HTTP/1.1" 200 -
+[ 2025-09-04 22:10:16,638 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 22:10:16] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2025-09-04 22:10:16,749 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 22:10:16] "[33mGET /script.js HTTP/1.1[0m" 404 -
+[ 2025-09-04 22:10:23,224 ] 69 root - INFO - Entered initiate_data_ingestion method of Data_Ingestion class
+[ 2025-09-04 22:10:23,227 ] 39 root - INFO - Exporting data from mongodb
+[ 2025-09-04 22:10:23,462 ] 46 root - INFO - Saving exported data into feature store file path: artifacts\09_04_2025_22_10_01\data_ingestion
+[ 2025-09-04 22:10:23,474 ] 74 root - INFO - Got the data from mongodb
+[ 2025-09-04 22:10:23,474 ] 76 root - INFO - Exited initiate_data_ingestion method of Data_Ingestion class
+[ 2025-09-04 22:10:23,474 ] 252 root - INFO - Entered initiate_data_validation method of Data_Validation class
+[ 2025-09-04 22:10:23,474 ] 255 root - INFO - Initiated data validation for the dataset
+[ 2025-09-04 22:10:23,492 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 22:10:23] "[35m[1mGET /train HTTP/1.1[0m" 500 -
+[ 2025-09-04 22:10:23,500 ] 69 root - INFO - Entered initiate_data_ingestion method of Data_Ingestion class
+[ 2025-09-04 22:10:23,500 ] 39 root - INFO - Exporting data from mongodb
+[ 2025-09-04 22:10:23,514 ] 46 root - INFO - Saving exported data into feature store file path: artifacts\09_04_2025_22_10_01\data_ingestion
+[ 2025-09-04 22:10:23,531 ] 74 root - INFO - Got the data from mongodb
+[ 2025-09-04 22:10:23,531 ] 76 root - INFO - Exited initiate_data_ingestion method of Data_Ingestion class
+[ 2025-09-04 22:10:23,531 ] 252 root - INFO - Entered initiate_data_validation method of Data_Validation class
+[ 2025-09-04 22:10:23,532 ] 255 root - INFO - Initiated data validation for the dataset
+[ 2025-09-04 22:10:23,572 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 22:10:23] "[35m[1mGET /train HTTP/1.1[0m" 500 -
+[ 2025-09-04 22:10:23,819 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 22:10:23] "[36mGET /train?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[ 2025-09-04 22:10:23,913 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 22:10:23] "[36mGET /train?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[ 2025-09-04 22:10:24,288 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 22:10:24] "GET /train?__debugger__=yes&cmd=resource&f=console.png&s=SbM8BLNo9j6PyUIv6lkz HTTP/1.1" 200 -

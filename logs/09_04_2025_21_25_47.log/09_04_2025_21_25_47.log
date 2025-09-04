@@ -1,0 +1,17 @@
+[ 2025-09-04 21:25:49,584 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-09-04 21:25:49,589 ] 97 werkzeug - INFO -  * Debugger PIN: 931-948-689
+[ 2025-09-04 21:26:01,072 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:26:01] "GET / HTTP/1.1" 200 -
+[ 2025-09-04 21:26:06,199 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:26:06] "GET /predict HTTP/1.1" 200 -
+[ 2025-09-04 21:26:06,227 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:26:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+[ 2025-09-04 21:26:06,557 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:26:06] "[33mGET /script.js HTTP/1.1[0m" 404 -
+[ 2025-09-04 21:26:12,610 ] 69 root - INFO - Entered initiate_data_ingestion method of Data_Ingestion class
+[ 2025-09-04 21:26:12,612 ] 39 root - INFO - Exporting data from mongodb
+[ 2025-09-04 21:26:12,897 ] 46 root - INFO - Saving exported data into feature store file path: artifacts\09_04_2025_21_25_48\data_ingestion
+[ 2025-09-04 21:26:12,911 ] 74 root - INFO - Got the data from mongodb
+[ 2025-09-04 21:26:12,911 ] 76 root - INFO - Exited initiate_data_ingestion method of Data_Ingestion class
+[ 2025-09-04 21:26:12,911 ] 252 root - INFO - Entered initiate_data_validation method of Data_Validation class
+[ 2025-09-04 21:26:12,911 ] 255 root - INFO - Initiated data validation for the dataset
+[ 2025-09-04 21:26:12,937 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:26:12] "[35m[1mGET /train HTTP/1.1[0m" 500 -
+[ 2025-09-04 21:26:12,990 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:26:12] "[36mGET /train?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+[ 2025-09-04 21:26:13,301 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:26:13] "[36mGET /train?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+[ 2025-09-04 21:26:13,680 ] 97 werkzeug - INFO - 127.0.0.1 - - [04/Sep/2025 21:26:13] "GET /train?__debugger__=yes&cmd=resource&f=console.png&s=1m43i5OsdnQ58bEcsJi3 HTTP/1.1" 200 -
